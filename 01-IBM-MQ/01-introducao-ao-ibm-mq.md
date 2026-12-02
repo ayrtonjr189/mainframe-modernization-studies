@@ -143,3 +143,17 @@ O IBM MQ é uma tecnologia que permite a comunicação entre aplicações por me
 Sua utilização possibilita o desacoplamento entre sistemas, a comunicação assíncrona e o controle do processamento das mensagens.
 
 Em ambientes Mainframe, programas COBOL podem utilizar essa tecnologia para integrar aplicações legadas a outros sistemas, contribuindo para a comunicação entre diferentes plataformas e ambientes tecnológicos.
+
+---
+## Exercícios para consolidar seu aprendizado
+
+Agora tente responder estas perguntas sem consultar o material:
+
+1. O que é IBM MQ e qual problema ele resolve?
+2. Qual é a diferença entre uma aplicação emissora e uma receptora?
+3. Por que uma aplicação pode continuar trabalhando mesmo quando a aplicação de destino está indisponível?
+4. O que acontece com as mensagens que aguardam processamento em uma fila?
+5. Qual é a diferença entre uma mensagem persistente e uma não persistente?
+6. Qual é a finalidade dos comandos MQCMIT e MQBACK?
+7. Como um programa COBOL pode utilizar o IBM MQ para se comunicar com outro sistema?
+
