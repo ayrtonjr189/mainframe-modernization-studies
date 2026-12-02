@@ -95,15 +95,15 @@ O IBM MQ utiliza filas de mensagens para permitir essa comunicação assíncrona
 
 Agora quero verificar se você realmente assimilou a diferença. Responda com suas próprias palavras, sem se preocupar em utilizar termos técnicos perfeitos.
 
-- 1) Em uma comunicação síncrona, por que a aplicação que fez a solicitação precisa aguardar a outra aplicação?
+1. Em uma comunicação síncrona, por que a aplicação que fez a solicitação precisa aguardar a outra aplicação?
 
-- 2) Imagine que um sistema bancário envia uma solicitação de consulta de saldo para outro sistema, mas esse segundo sistema está temporariamente indisponível. O que pode acontecer em uma comunicação síncrona?
+2. Imagine que um sistema bancário envia uma solicitação de consulta de saldo para outro sistema, mas esse segundo sistema está temporariamente indisponível. O que pode acontecer em uma comunicação síncrona?
 
-- 3) Na comunicação assíncrona utilizando IBM MQ, o que acontece com a mensagem quando a aplicação destinatária está indisponível?
+3. Na comunicação assíncrona utilizando IBM MQ, o que acontece com a mensagem quando a aplicação destinatária está indisponível?
 
-- 4) Qual é a principal vantagem da comunicação assíncrona em relação à síncrona quando estamos trabalhando com sistemas bancários?
+4. Qual é a principal vantagem da comunicação assíncrona em relação à síncrona quando estamos trabalhando com sistemas bancários?
 
-- 5) Imagine que você tem duas aplicações:
+5. Imagine que você tem duas aplicações:
      - Aplicação A: recebe solicitações de transferência.
      - Aplicação B: processa as transferências.
 
