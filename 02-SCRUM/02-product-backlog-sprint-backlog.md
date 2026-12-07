@@ -185,22 +185,6 @@ Ao concluir esta aula, os principais conceitos são:
 
 ---
 
-## 9. Resultado da avaliação
-
-| Questão | Assunto | Avaliação |
-|---|---|---|
-| 1 | Product Backlog | 🟢 Compreendido |
-| 2 | Sprint Backlog | 🟢 Compreendido |
-| 3 | User Story | 🟡 Pequeno ajuste na identificação do usuário beneficiado |
-| 4 | Critérios de aceitação | 🟢 Compreendido |
-| 5 | Aplicação prática | 🟢 Compreendido |
-
-**Resultado:** 4 questões consolidadas e 1 com pequeno ajuste.
-
-O principal ponto de atenção é identificar corretamente quem utiliza ou se beneficia da funcionalidade ao elaborar uma User Story.
-
----
-
 ## 10. Referência
 
 Scrum Guide 2020 — conceitos de Product Backlog, Sprint Backlog, Sprint Planning, Increment e responsabilidades do Scrum Team.
